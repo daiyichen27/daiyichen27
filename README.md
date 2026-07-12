@@ -1,4 +1,6 @@
-## Hi there 👋
+### Hi there 👋
+## I am Yichen Dai
+I am a student majoring in Computer Science at UC Santa Barbara College of Engineering. 
 
 <!--
 **daiyichen27/daiyichen27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
